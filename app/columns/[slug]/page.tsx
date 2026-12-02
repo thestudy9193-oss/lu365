@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: column.title,
       description: column.summary,
       type: "article",
+      url: `/columns/${encodeURIComponent(slug)}`,
       publishedTime: column.date,
       images: column.thumbnail ? [column.thumbnail] : [siteConfig.seo.ogImage],
     },

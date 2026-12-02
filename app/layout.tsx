@@ -20,7 +20,10 @@ export const metadata: Metadata = {
   creator: siteConfig.name,
   publisher: siteConfig.name,
   category: "의료",
-  alternates: { canonical: "/" },
+  alternates: {
+    canonical: "/",
+    types: { "application/rss+xml": [{ url: "/rss.xml", title: `${siteConfig.name} 건강 칼럼` }] },
+  },
   openGraph: {
     title: seo.defaultTitle,
     description: seo.defaultDescription,
@@ -52,7 +55,10 @@ export const metadata: Metadata = {
   },
   verification: {
     ...(seo.googleVerification ? { google: seo.googleVerification } : {}),
-    ...(seo.naverVerification ? { other: { "naver-site-verification": seo.naverVerification } } : {}),
+    other: {
+      ...(seo.naverVerification ? { "naver-site-verification": seo.naverVerification } : {}),
+      ...(seo.bingVerification ? { "msvalidate.01": seo.bingVerification } : {}),
+    },
   },
   other: {
     // 카카오톡·네이버 공유 썸네일 보조

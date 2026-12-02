@@ -11,8 +11,8 @@ export default function StoriesSection({ columns }: { columns: ColumnMeta[] }) {
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-10">
             <div>
               <p className="font-display italic text-sm mb-3" style={{ color: "#9E8676" }}>Luwon Story</p>
-              <h2 className="font-serif-kr text-[1.7rem] sm:text-3xl lg:text-[2.4rem] font-semibold leading-tight" style={{ color: "#2A1C14", letterSpacing: "-0.5px" }}>
-                교통사고·통증 치료,
+              <h2 className="font-serif-kr text-[1.7rem] sm:text-3xl lg:text-[2.4rem] font-semibold leading-tight" style={{ color: "#2A1C14", letterSpacing: "-1px" }}>
+                교통사고/통증 치료,
                 <br />
                 루원365 건강 이야기
               </h2>

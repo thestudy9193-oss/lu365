@@ -14,8 +14,11 @@ export const metadata: Metadata = {
   description:
     "인천 교통사고한의원 루원365한의원이 전하는 건강 이야기. 교통사고 후유증과 자동차보험 한방치료, 목·허리 디스크, 추나요법, 체형교정, 다이어트 정보를 한의사가 직접 안내합니다.",
   keywords: ["교통사고한의원", "교통사고 후유증", "자동차보험 한의원", "추나요법", "인천 한의원"],
-  alternates: { canonical: "/columns" },
-  openGraph: { images: [siteConfig.seo.ogImage] },
+  alternates: {
+    canonical: "/columns",
+    types: { "application/rss+xml": [{ url: "/rss.xml", title: `${siteConfig.name} 건강 칼럼` }] },
+  },
+  openGraph: { url: "/columns", images: [siteConfig.seo.ogImage] },
 };
 
 type Props = { searchParams: Promise<{ category?: string }> };
@@ -54,8 +57,8 @@ export default async function ColumnsPage({ searchParams }: Props) {
               <br />
               건강 이야기
             </h1>
-            <p className="mt-4 text-[13.5px] sm:text-[15px] max-w-xl leading-relaxed text-pretty-ko" style={{ color: "rgba(250,246,241,0.65)" }}>
-              한의사가 직접 전하는 통증·척추·체형·다이어트 정보. 정보 제공을 목적으로 작성된 글이며 의료 상담을 대체하지 않습니다.
+            <p className="mt-4 text-[13.5px] sm:text-[15px] leading-relaxed text-pretty-ko lg:whitespace-nowrap" style={{ color: "rgba(250,246,241,0.65)" }}>
+              한의사가 직접 전하는 통증, 척추, 체형, 다이어트 정보. 정보 제공을 목적으로 작성된 글이며 의료 상담을 대체하지 않습니다.
             </p>
           </div>
           <WriteButton authenticated={authenticated} />

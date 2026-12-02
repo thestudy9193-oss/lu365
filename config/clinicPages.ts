@@ -35,7 +35,7 @@ export type ClinicPage = {
 export const clinicPages: ClinicPage[] = [
   {
     key: "accident",
-    seoTitle: "인천 교통사고한의원 — 자동차보험 본인부담금 0원",
+    seoTitle: "인천 교통사고한의원, 자동차보험 본인부담금 0원",
     description:
       "인천 서구 가정동 교통사고한의원 루원365한의원. 자동차보험 적용으로 추나·약침·침·한약·입원치료까지 본인부담금 0원. 사고 직후부터 후유증 관리까지 365일 진료합니다.",
     keywords: ["교통사고한의원", "인천교통사고한의원", "가정동 교통사고한의원", "청라 교통사고한의원", "교통사고 후유증 치료", "자동차보험 한의원"],
@@ -88,11 +88,11 @@ export const clinicPages: ClinicPage[] = [
       },
     ],
     columnCategories: ["교통사고"],
-    carousel: { name: "교통사고 클리닉 · 자동차보험 본인부담금 0원", image: "/carousel/01-accident.jpg" },
+    carousel: { name: "교통사고 클리닉, 자동차보험 본인부담금 0원", image: "/carousel/01-accident-photo.jpg" },
   },
   {
     key: "inpatient",
-    seoTitle: "교통사고 입원 한의원 — 1~3인 입원실",
+    seoTitle: "교통사고 입원 한의원, 1~3인 입원실",
     description:
       "인천 입원 가능한 한의원 루원365한의원. 1~3인 입원실, 전동베드 Rx-550과 개인용 32인치 TV. 교통사고 후유증·디스크·협착증 집중 입원치료를 자동차보험으로 받으실 수 있습니다.",
     keywords: ["교통사고 입원실", "1~3인 입원실 한의원", "인천 입원 한의원", "교통사고 입원 한의원", "한방 입원치료"],
@@ -142,11 +142,11 @@ export const clinicPages: ClinicPage[] = [
       },
     ],
     columnCategories: ["교통사고"],
-    carousel: { name: "1~3인 입원실 · 집중 입원치료", image: "/carousel/02-inpatient.jpg" },
+    carousel: { name: "1~3인 입원실, 집중 입원치료", image: "/carousel/02-inpatient-photo.jpg" },
   },
   {
     key: "spine",
-    seoTitle: "목디스크 · 허리디스크 한의원 — 척추 클리닉",
+    seoTitle: "목디스크, 허리디스크 한의원, 척추 클리닉",
     description:
       "목·허리 디스크, 퇴행성 디스크, 척추관 협착증, 척추전방전위증. 루원365한의원 척추 클리닉은 추나요법·약침·침 치료로 수술 전 단계의 비수술 치료와 재발 관리를 함께합니다.",
     keywords: ["목디스크 허리디스크 한의원", "척추관 협착증", "허리디스크 한방치료", "추나요법", "인천 서구 한의원"],
@@ -198,11 +198,11 @@ export const clinicPages: ClinicPage[] = [
       },
     ],
     columnCategories: ["척추·디스크", "추나요법"],
-    carousel: { name: "척추 클리닉 · 목·허리 디스크 추나요법", image: "/carousel/03-chuna.jpg" },
+    carousel: { name: "척추 클리닉, 목 허리 디스크 추나요법", image: "/carousel/03-spine-photo.jpg" },
   },
   {
     key: "pain",
-    seoTitle: "관절 · 통증 클리닉 — 무릎 · 어깨 · 수술 후 재활",
+    seoTitle: "관절, 통증 클리닉, 무릎, 어깨, 수술 후 재활",
     description:
       "무릎·어깨 관절 통증, 수술 후 재활, 팔꿈치·발 통증. 루원365한의원 관절·통증 클리닉은 통증의 원인을 분석해 침·약침·추나·물리치료로 1:1 맞춤 치료를 진행합니다.",
     keywords: ["관절 통증 한의원", "어깨 통증 한의원", "무릎 통증 한의원", "수술 후 재활 한의원", "인천 서구 한의원"],
@@ -248,11 +248,11 @@ export const clinicPages: ClinicPage[] = [
       },
     ],
     columnCategories: ["통증 관리"],
-    carousel: { name: "관절 · 통증 클리닉 · 1:1 맞춤 치료", image: "/carousel/04-pain.jpg" },
+    carousel: { name: "관절 통증 클리닉, 1:1 맞춤 치료", image: "/carousel/04-pain-photo.jpg" },
   },
   {
     key: "posture",
-    seoTitle: "체형교정 한의원 — 거북목 · 골반 · 척추측만 · 어린이 클리닉",
+    seoTitle: "체형교정 한의원, 거북목, 골반, 척추측만, 어린이 클리닉",
     description:
       "일자목·거북목, 골반 틀어짐, 휜다리, 척추측만증 체형교정. 엑스바디 체형분석과 족부 분석으로 원인을 확인하고 추나요법으로 교정합니다. 성장·비염·아토피 어린이 한방 진료도 함께합니다.",
     keywords: ["체형교정 한의원", "거북목 교정", "골반 교정 한의원", "척추측만증 한의원", "어린이 한의원"],
@@ -299,11 +299,11 @@ export const clinicPages: ClinicPage[] = [
       },
     ],
     columnCategories: ["체형교정", "추나요법"],
-    carousel: { name: "체형교정 · 거북목·골반 교정", image: "/carousel/05-posture.jpg" },
+    carousel: { name: "체형교정, 거북목 골반 교정", image: "/carousel/05-posture-photo.jpg" },
   },
   {
     key: "diet",
-    seoTitle: "다이어트 한의원 — 1:1 맞춤 한약 · 심부고주파",
+    seoTitle: "다이어트 한의원, 1:1 맞춤 한약, 심부고주파",
     description:
       "루원365한의원 다이어트 클리닉. 체성분 검사 후 1:1 맞춤 한약 처방, 식단 관리, 아디포7000d 심부고주파·쿨쎄라·cyro-k 전신 냉각까지 사후 관리를 함께합니다.",
     keywords: ["다이어트 한의원", "한방 다이어트", "다이어트 한약", "인천 다이어트 한의원", "루원시티 한의원"],
@@ -344,7 +344,7 @@ export const clinicPages: ClinicPage[] = [
       },
     ],
     columnCategories: ["다이어트"],
-    carousel: { name: "다이어트 클리닉 · 1:1 맞춤 처방", image: "/carousel/06-diet.jpg" },
+    carousel: { name: "다이어트 클리닉, 1:1 맞춤 처방", image: "/carousel/06-diet-photo.jpg" },
   },
 ];
 

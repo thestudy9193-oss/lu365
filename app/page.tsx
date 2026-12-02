@@ -18,7 +18,10 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: siteConfig.seo.defaultTitle,
   description: siteConfig.seo.defaultDescription,
-  alternates: { canonical: "/" },
+  alternates: {
+    canonical: "/",
+    types: { "application/rss+xml": [{ url: "/rss.xml", title: `${siteConfig.name} 건강 칼럼` }] },
+  },
 };
 
 export default async function HomePage() {

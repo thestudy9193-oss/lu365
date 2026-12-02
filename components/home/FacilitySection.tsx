@@ -34,7 +34,7 @@ export default function FacilitySection() {
                 <source src="/lobby-video.mp4" type="video/mp4" />
               </video>
               <span className="absolute left-3 sm:left-4 bottom-3 sm:bottom-4 text-[11px] sm:text-xs px-2.5 sm:px-3 py-1 sm:py-1.5" style={{ backgroundColor: "rgba(42,28,20,0.75)", color: "#FAF6F1" }}>
-                접수 · 로비
+                접수/로비
               </span>
             </div>
           </FadeIn>

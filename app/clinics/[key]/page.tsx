@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: `${page.h1} | ${siteConfig.name}`,
       description: page.description,
       type: "website",
+      url: `/clinics/${page.key}`,
       images: [page.carousel.image],
     },
   };

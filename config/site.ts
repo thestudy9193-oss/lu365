@@ -224,7 +224,8 @@ export const siteConfig = {
   // 둘러보기 갤러리
   facilities: [
     { src: "/entrance.jpg", label: "입구", wide: false },
-    { src: "/reception.jpg", label: "데스크 · 홀", wide: true },
+    { src: "/clinic-treatment.jpg", label: "물리치료실", wide: false },
+    { src: "/reception.jpg", label: "데스크/홀", wide: true },
     { src: "/lobby.jpg", label: "대기 로비", wide: false },
     { src: "/clinic-consult.jpg", label: "진료실", wide: false },
     { src: "/treatment-room.jpg", label: "치료실", wide: true },
@@ -294,7 +295,7 @@ export const siteConfig = {
 
   seo: {
     defaultTitle: "루원365한의원 - 교통사고한의원, 1~3인 입원실 | 인천 서구 가정동",
-    titleTemplate: "%s | 루원365한의원 · 인천 교통사고한의원",
+    titleTemplate: "%s | 루원365한의원",
     defaultDescription:
       "인천 교통사고한의원 루원365한의원. 자동차보험 적용으로 본인부담금 0원, 1~3인 입원실 운영. 교통사고 후유증, 목·허리 디스크, 추나요법, 체형교정, 다이어트까지 4명의 한의사가 365일 진료합니다. 가정역 6번 출구 401m.",
     siteUrl: "https://ru1.kr",
@@ -302,7 +303,9 @@ export const siteConfig = {
     ogImageSquare: "/og-square.jpg",
     // 발급 후 값만 채우면 검색엔진 소유 확인이 완료됩니다.
     naverVerification: "02659d9f39769c9eb3b575ac59be36a42203b8f7",
-    googleVerification: "",
+    googleVerification: "OA30XuQR5r4_OJ3K9Dj1cr5mpjHYgvEtzZlFmTb7sJM",
+    // 빙 웹마스터 도구 메타태그 값 (ChatGPT 검색이 빙 색인을 씀)
+    bingVerification: "",
   },
 };
 
